@@ -1,0 +1,163 @@
+# Privacy Policy
+
+Last updated: April 27, 2026
+
+This Privacy Policy describes how RelayForge ("RelayForge", "we", "our", or "us") handles information when you use the RelayForge Android app.
+
+Developer: X-LABS  
+Privacy contact: x-labs-android@hotmail.com
+
+## Information RelayForge Handles
+
+RelayForge is an SSH connection manager, terminal workflow, and automation app. Depending on how you use the app, RelayForge may handle the following information.
+
+### Account Information
+
+If you create an account or sign in, RelayForge may collect and process:
+
+- Email address
+- Display name
+- Firebase account identifier
+- Google sign-in information, if you choose Google sign-in
+- Billing email, if you provide one
+- Subscription preferences and account settings
+- Optional authenticator app setup information
+
+Account services are provided through Firebase Authentication and Firebase Firestore.
+
+### SSH Connection and Terminal Data
+
+RelayForge lets you save and use SSH connection details, including:
+
+- Hostnames or IP addresses
+- Ports
+- Usernames
+- Authentication method settings
+- Passwords, password hints, private key paths, passphrase hints, proxy settings, tags, and connection preferences
+- Known host fingerprints
+- Recent terminal/session metadata
+
+RelayForge uses this information to connect to the remote hosts you configure. The remote host you connect to may receive your username, authentication material, commands, scripts, uploaded files, and other information you send through the SSH session.
+
+### Automation and Script Data
+
+If you use automation features, RelayForge may store:
+
+- Automation flows
+- Saved scripts
+- Script schedules
+- Command payloads
+- Upload/download paths
+- Automation run metadata
+
+This information is used to run the actions you configure.
+
+### App Settings and Security Preferences
+
+RelayForge may store local app settings such as:
+
+- Theme and terminal palette preferences
+- Dashboard layout preferences
+- Privacy and network preferences, such as strict host key checking, key-only authentication, and proxy requirements
+- Local PIN lock status
+
+If you enable a PIN, RelayForge stores a salted hash of the PIN, not the plain PIN.
+
+### Purchase and Subscription Information
+
+RelayForge uses Google Play Billing to offer and verify premium access. Google Play processes purchase and payment information. RelayForge receives purchase status information needed to unlock premium features, but it does not receive your full payment card details.
+
+## How Information Is Stored
+
+RelayForge stores most operational data on your device.
+
+If you sign in, RelayForge stores account profile data in Firebase. If premium cloud sync is active, RelayForge may also sync your saved connections, automation data, and app preferences to Firebase Firestore so they can be restored or shared across your signed-in devices.
+
+For free users, operational data such as connections, automation, and app settings is intended to remain local to the device unless premium cloud sync is active.
+
+## How We Use Information
+
+RelayForge uses information to:
+
+- Provide SSH connection, terminal, automation, and scripting features
+- Save your connections, settings, scripts, and preferences
+- Authenticate your account
+- Sync eligible profile and premium cloud data
+- Verify subscription status and unlock premium features
+- Improve reliability, security, and user support
+- Comply with legal, security, and platform requirements
+
+We do not sell your personal information.
+
+## Sharing of Information
+
+RelayForge may share or transmit information in the following limited ways:
+
+- With Firebase Authentication and Firebase Firestore, for account sign-in, profile storage, and optional cloud sync
+- With Google Play Billing, for purchase and subscription processing
+- With Google sign-in services, if you choose Google sign-in
+- With remote SSH servers, proxy servers, or jump hosts that you configure and connect to
+- When required by law, legal process, or to protect the rights, safety, and security of users, RelayForge, or others
+
+RelayForge does not share your saved SSH data with advertising networks.
+
+## Third-Party Services
+
+RelayForge uses third-party services that may process data under their own privacy policies, including:
+
+- Google Firebase Authentication
+- Google Firebase Firestore
+- Google Play Billing
+- Google sign-in services
+
+You should also review Google's privacy policy for information about how Google handles data through these services.
+
+## Permissions
+
+RelayForge may request Android permissions needed for app functionality, including:
+
+- Internet access, to connect to SSH servers, Firebase, Google services, and Google Play Billing
+- Schedule exact alarm, to run scheduled automation at configured times
+- Receive boot completed, to restore scheduled automation after device restart
+
+RelayForge does not request access to contacts, photos, camera, microphone, SMS, or call logs for its core SSH and automation features.
+
+## Data Retention
+
+Local app data remains on your device until you delete it in the app, clear app storage, or uninstall RelayForge.
+
+Account and cloud sync data is retained while your account is active or as needed to provide the service. You can request deletion of your account and associated cloud data by contacting us at x-labs-android@hotmail.com.
+
+Some purchase records may be retained by Google Play according to Google's billing, tax, and legal requirements.
+
+## Data Deletion
+
+You can delete saved connections, scripts, automation flows, known hosts, and local settings from within the app where those controls are available, or by clearing the app's storage from Android settings.
+
+To request deletion of your RelayForge account and associated cloud data, contact x-labs-android@hotmail.com with the email address used for your RelayForge account. We may need to verify your request before deleting account data.
+
+Deleting your RelayForge account does not automatically cancel a Google Play subscription. You can manage or cancel subscriptions through Google Play.
+
+## Security
+
+We use reasonable technical and organizational measures to protect information handled by RelayForge. These include Android app sandboxing, Firebase security features, Google Play Billing security, and local hashing for PIN lock data.
+
+No method of transmission or storage is completely secure. You are responsible for protecting your device, choosing strong SSH credentials, safeguarding private keys and passwords, and connecting only to hosts you trust.
+
+## Children's Privacy
+
+RelayForge is not intended for children under 13, and we do not knowingly collect personal information from children under 13. If you believe a child has provided personal information through RelayForge, contact us so we can review and delete it where appropriate.
+
+## International Users
+
+Your information may be processed in countries other than your own, including countries where Google or its service providers operate. By using RelayForge, you understand that information may be transferred and processed as described in this policy.
+
+## Changes to This Policy
+
+We may update this Privacy Policy from time to time. When we do, we will update the "Last updated" date above. Material changes may also be communicated through the app, the Google Play listing, or the public project page where this policy is published.
+
+## Contact
+
+For privacy questions, data access requests, or deletion requests, contact:
+
+x-labs-android@hotmail.com
